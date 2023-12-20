@@ -1,4 +1,10 @@
-This is the overall flow for importing content into the Akumina SharePoint site.
+This is the overall flow for importing content into the Akumina SharePoint site from the Drupal 7 myNCI site. Roughly what we have to do is:
+
+- Load all the content from Drupal
+- Process content to determine URLs and convert fields
+- Insert content into SharePoint
+
+## Diagram
 
 ```mermaid=
 flowchart TD
