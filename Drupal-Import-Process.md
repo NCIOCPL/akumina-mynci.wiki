@@ -6,7 +6,7 @@ This is the overall flow for importing content into the Akumina SharePoint site 
 
 ## Diagram
 
-```mermaid=
+```mermaid
 flowchart TD
 
     start((Start)):::start
