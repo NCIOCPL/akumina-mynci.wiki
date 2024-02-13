@@ -11,8 +11,8 @@ Here are the setup steps. You will need to fill in some variables:
   - Go to `https://nih.sharepoint.com/sites/<site-name>/_layouts/15/AppRegNew.aspx`
   - Click "Generate" for both Client ID and Client Secret
   - Type in `NIH-NCI-myNCI-<tier>-Data-Importer` for the title
-  - Type in <domain> for the domain
-  - Type in https://<domain> for the redirect
+  - Type in `<domain>` for the domain
+  - Type in `https://<domain>` for the redirect
   - Click "Create" and then copy down the outputs in a secure location
 
 ##  Grant permissions to the application
