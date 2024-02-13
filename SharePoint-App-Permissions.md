@@ -8,7 +8,7 @@ Here are the setup steps. You will need to fill in some variables:
 
 ## Register a new application
 
-  - Go to `https://nih.sharepoint.com/sites/<site-name>/_layouts/15/AppRegNew.aspx`
+  - Go to `https://nih.sharepoint.com/sites/`<site-name>`/_layouts/15/AppRegNew.aspx`
   - Click "Generate" for both Client ID and Client Secret
   - Type in `NIH-NCI-myNCI-<tier>-Data-Importer` for the title
   - Type in `<domain>` for the domain
@@ -18,7 +18,7 @@ Here are the setup steps. You will need to fill in some variables:
 ##  Grant permissions to the application
 
   - [Microsoft documentation here](https://learn.microsoft.com/en-us/sharepoint/dev/sp-add-ins/add-in-permissions-in-sharepoint)
-  - Go to https://nih.sharepoint.com/sites/<site-name>/_layouts/15/AppInv.aspx
+  - Go to https://nih.sharepoint.com/sites/`<site-name>`/_layouts/15/AppInv.aspx
   - Paste in the app ID from the registration and click "Lookup"
   - It will autofill the other fields
   - Enter the XML below
