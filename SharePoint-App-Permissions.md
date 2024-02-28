@@ -18,7 +18,7 @@ Here are the setup steps. You will need to fill in some variables:
 ##  Grant permissions to the application
 
   - [Microsoft documentation here](https://learn.microsoft.com/en-us/sharepoint/dev/sp-add-ins/add-in-permissions-in-sharepoint)
-  - Go to https://nih.sharepoint.com/sites/<site-name>/_layouts/15/AppInv.aspx
+  - Go to `https://nih.sharepoint.com/sites/<site-name>/_layouts/15/AppInv.aspx`
   - Paste in the app ID from the registration and click "Lookup"
   - It will autofill the other fields
   - Enter the XML below
@@ -33,5 +33,5 @@ Here are the setup steps. You will need to fill in some variables:
   - Choose to Trust the application
 
 ## View permissions
-  - Go to https://nih.sharepoint.com/sites/<site-name>/_layouts/15/AppPrincipals.aspx
+  - Go to `https://nih.sharepoint.com/sites/<site-name>/_layouts/15/AppPrincipals.aspx`
   - You should see your application listed (note, you cannot see the actual permissions assigned)
