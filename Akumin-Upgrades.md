@@ -24,4 +24,5 @@ Steps:
 
 Issues:
 
-- #85
+- [#85](https://github.com/NCIOCPL/akumina-mynci/issues/85)
+- [#86](https://github.com/NCIOCPL/akumina-mynci/issues/86)
