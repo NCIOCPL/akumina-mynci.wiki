@@ -24,5 +24,5 @@ Steps:
 
 Issues:
 
-- [#85](https://github.com/NCIOCPL/akumina-mynci/issues/85)
-- [#86](https://github.com/NCIOCPL/akumina-mynci/issues/86)
+- [#85](https://github.com/NCIOCPL/akumina-mynci/issues/85): Can be done post-release
+- [#86](https://github.com/NCIOCPL/akumina-mynci/issues/86): Can be done post-release
