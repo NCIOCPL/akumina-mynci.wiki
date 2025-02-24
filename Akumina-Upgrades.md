@@ -1,5 +1,9 @@
 This page captures the steps needed for Akumina upgrades that aren't done through the codebase.
 
+## Akumina Core 6.2.2405.13081
+
+Exactly the same as 6.2.2405.1308 except that jsTree has been removed for security reasons.
+
 ## Akumina Core 6.2.2405.1308
 
 Date: February 2025
